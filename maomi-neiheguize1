@@ -2,7 +2,7 @@
 [RoutingRule]
 #检测下发
 DOMAIN,down.anticheatexpert.com,DIRECT
-DOMAIN,nj.cschannel.anticheatexpert.com,PROXY
+DOMAIN-KEYWORD,anticheatexpert.com,PROXY
 
 #验证域名
 DOMAIN,www.baidu.com,PROXY
